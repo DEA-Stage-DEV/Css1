@@ -1,0 +1,43 @@
+.eco1 {
+color: aqua;
+}
+.eco2 {
+    color: aquamarine;
+}
+.eco3 {
+    color: blue;
+}
+.eco4{
+    color: blueviolet;
+}
+.eco5{
+    color:green;
+}
+.eco6{
+    color: black;
+}
+.button{
+    color: fuchsia;
+    background-color: aqua;
+}
+#A{
+    color: gold;
+}
+#B{
+    color: greenyellow;
+}
+#C{
+    color: grey;
+}
+#D{
+    color: darkgreen;
+}
+#E{
+    color: darkkhaki;
+}
+#F{
+    color:green ; 
+}
+body{
+    background-color: bisque;
+}
